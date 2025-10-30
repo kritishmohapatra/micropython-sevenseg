@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name='sevenseg',                  
+    name='micropython-sevenseg',                  
     version='1.0.0',                  
     description='A simple MicroPython library for controlling 7-segment displays.',
     author='Kritish Mohapatra',       
