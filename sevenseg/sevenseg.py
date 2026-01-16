@@ -76,10 +76,7 @@ class SevenSeg:
         pattern = self.digits[num]
         for pin, seg_on in zip(self.segments, pattern):
             # Adjust logic for common anode or cathode
-            if self.common_anode:
-                pin.value(0 if seg_on else 1)
-            else:
-                pin.value(1 if seg_on else 0)
+            pin.value(seg_on ^ self.common_anode)
 
     # ---------------------------------------------------------
     def clear(self):
@@ -101,10 +98,6 @@ class SevenSeg:
             on (bool): True to turn on DP, False to turn off.
         """
         if not self.dp:
-            return  # If no DP pin connected, ignore
-
-        if self.common_anode:
-            self.dp.value(0 if not on else 1)
-        else:
-            self.dp.value(1 if on else 0)
+            return
+        self.dp.value(on ^ self.common_anode)
 

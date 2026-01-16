@@ -78,6 +78,14 @@ sevenseg.py → /
 This project is licensed under the **MIT License**.  
 © 2025 Kritish Mohapatra – Open Source for MicroPython Community 💡
 
+## 🔄 What's New in v1.1.0
+
+- Optimized segment control logic using XOR operation
+- Correct decimal point (DP) behavior for common anode and cathode displays
+- Cleaner and faster pin value handling
+- Community-reviewed improvements
+
+
 ## ❤️ Contribute
 
 Pull requests are welcome!  
