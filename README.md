@@ -7,8 +7,11 @@ A lightweight, easy-to-use **MicroPython library** to control **single-digit 7-s
   <a href="https://www.espressif.com/en/products/socs/esp32"><img src="https://img.shields.io/badge/ESP32-Supported-orange?logo=espressif&logoColor=white" alt="ESP32"></a>
   <a href="https://www.espressif.com/en/products/socs/esp8266"><img src="https://img.shields.io/badge/ESP8266-Supported-red?logo=espressif&logoColor=white" alt="ESP8266"></a>
   <a href="https://www.raspberrypi.com/products/raspberry-pi-pico/"><img src="https://img.shields.io/badge/Raspberry%20Pi%20Pico%20 2 W-Compatible-darkgreen?logo=raspberrypi&logoColor=white" alt="Pico 2 W"></a>
-  <a href="https://github.com/kritishmohapatra/sevenseg-micropython/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?logo=open-source-initiative&logoColor=white" alt="License"></a>
-  
+  <a href="https://github.com/kritishmohapatra/micropython-sevenseg/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?logo=open-source-initiative&logoColor=white" alt="License"></a>
+  <a href="https://pypi.org/project/micropython-sevenseg/">
+  <img src="https://img.shields.io/pypi/v/micropython-sevenseg?color=blue" alt="PyPI">
+</a>
+
 </p>
 
 
@@ -29,7 +32,8 @@ Copy the `sevenseg.py` file to your device using **Thonny**, **ampy**, or **rshe
 
 Or clone this repo:
 ```bash
-git clone https://github.com/kritishmohapatra/SevenSeg.git
+git clone https://github.com/kritishmohapatra/micropython-sevenseg.git
+
 # Copy to the root directory of your MicroPython board
 sevenseg.py → /
 ```
@@ -62,16 +66,18 @@ sevenseg.py → /
 | `dot(on=True)` | Turn the decimal point on/off |
 | `common_anode` | Set `True` for common-anode displays |
 ## 📦 Folder Structure
-    SevenSeg/
-        ├── sevenseg.py
-        ├── __init__.py
-    examples/
-        ├── sevenseg_esp32_demo.py
-        ├── sevenseg_esp8266_demo.py
-        └── sevenseg_pico2w_demo.py
-    setup.py
-    LICENSE
-    README.md
+    micropython-sevenseg/
+    ├── sevenseg/
+    │   ├── __init__.py
+    │   └── sevenseg.py
+    ├── examples/
+    │   ├── sevenseg_esp32_demo.py
+    │   ├── sevenseg_esp8266_demo.py
+    │   └── sevenseg_pico2w_demo.py
+    ├── setup.py
+    ├── LICENSE
+    └── README.md
+
 
 ## 📜 License
 
