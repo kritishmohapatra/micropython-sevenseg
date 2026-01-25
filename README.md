@@ -9,8 +9,12 @@ A lightweight, easy-to-use **MicroPython library** to control **single-digit 7-s
   <a href="https://www.raspberrypi.com/products/raspberry-pi-pico/"><img src="https://img.shields.io/badge/Raspberry%20Pi%20Pico%20 2 W-Compatible-darkgreen?logo=raspberrypi&logoColor=white" alt="Pico 2 W"></a>
   <a href="https://github.com/kritishmohapatra/micropython-sevenseg/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?logo=open-source-initiative&logoColor=white" alt="License"></a>
   <a href="https://pypi.org/project/micropython-sevenseg/">
-  <img src="https://img.shields.io/pypi/v/micropython-sevenseg?color=blue" alt="PyPI">
+    <img src="https://img.shields.io/pypi/v/micropython-sevenseg?color=blue" alt="PyPI">
+  </a>
+   <a href="https://github.com/mcauser/awesome-micropython">
+    <img src="https://awesome.re/badge.svg" alt="Awesome MicroPython">
 </a>
+
 
 </p>
 
